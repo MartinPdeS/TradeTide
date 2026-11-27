@@ -92,3 +92,8 @@ clean:
 	rm -rf $(BUILD_DIR) .skbuild
 	rm -f TradeTide/*.so TradeTide/*.a
 	rm -rf .pytest_cache htmlcov .coverage
+
+# Install the generator with: python -m pip install --group readme
+.PHONY: readme
+readme:
+	$(PYTHON) -m martinpdes_maintenance.cli readme

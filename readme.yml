@@ -1,0 +1,13 @@
+introduction: |-
+  Backtest a trading strategy against historical prices, then inspect its trade ledger,
+  equity, and drawdown. The example uses bundled EUR/USD data, so it can run without a
+  data-provider account.
+
+  See the `usage guide <https://github.com/MartinPdeS/TradeTide/blob/HEAD/USAGE.rst>`__ for further examples and implementation details.
+  Open the `project notebook in Colab <https://colab.research.google.com/github/MartinPdeS/TradeTide/blob/master/notebook.ipynb>`__.
+figure:
+  path: docs/images/gui-strategy-workspace.png
+  caption: Strategy configuration in the local research workspace.
+quickstart:
+  title: Run a backtest on bundled EUR/USD data
+  source: docs/examples/quickstart_backtest.py

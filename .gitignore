@@ -46,3 +46,7 @@ docs/source/gallery/
 !Makefile
 
 # Package specifics
+
+!/readme.yml
+
+!/USAGE.rst

@@ -5,7 +5,7 @@
 PYTHON ?= .venv/bin/python
 BUILD_DIR ?= build
 DOCS_BUILD_DIR ?= docs/_build
-DOCS_PYTHONPATH ?= ../MartinPdeS-docs
+DOCS_PYTHONPATH ?= $(PYTHONPATH)
 ROOT_DIR := $(CURDIR)
 PYBIND11_DIR = $(shell $(PYTHON) -m pybind11 --cmakedir)
 TAG_VERSION ?= $(or $(VERSION),$(filter v%,$(MAKECMDGOALS)))

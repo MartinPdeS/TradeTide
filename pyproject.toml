@@ -62,7 +62,7 @@ reporting = [
 testing = ["martinpdes-maintenance[testing]==0.2.4"]
 
 documentation = [
-    "MartinPdeS-docs>=0.4.0,<0.5",
+    "MartinPdeS-docs==0.6.1",
     "plotly>=5.0",
 ]
 
@@ -108,4 +108,4 @@ Documentation = "https://martinpdes.github.io/TradeTide/"
 Repository = "https://github.com/MartinPdeS/TradeTide"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance @ git+https://github.com/MartinPdeS/MartinPdeS-maintenance.git@1f47c0ca92f8d6fd7440190aa16c7bea662cd26d"]
+readme = ["martinpdes-maintenance==0.2.4"]

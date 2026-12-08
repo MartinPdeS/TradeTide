@@ -88,3 +88,14 @@ html {
         letter-spacing: -0.035em;
     }
 }
+
+.tradetide-home-logo {
+    max-width: min(100%, calc(100vw - 3rem)) !important;
+    height: auto;
+}
+
+@media (max-width: 767px) {
+    img.tradetide-home-logo {
+        margin-left: 0 !important;
+    }
+}

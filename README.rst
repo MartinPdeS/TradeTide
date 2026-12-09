@@ -7,7 +7,9 @@ TradeTide
 
 A package for stocks market backtesting.
 
-|mps-docs| |mps-python|
+|mps-pypi| |mps-downloads| |mps-pypi-release|
+
+|mps-conda| |mps-conda-downloads| |mps-conda-release|
 
 Backtest a trading strategy against historical prices, then inspect its trade ledger,
 equity, and drawdown. The example uses bundled EUR/USD data, so it can run without a
@@ -16,6 +18,8 @@ data-provider account.
 See the `usage guide <https://github.com/MartinPdeS/TradeTide/blob/HEAD/USAGE.rst>`__ for further examples and implementation details.
 Open the `project notebook in Colab <https://colab.research.google.com/github/MartinPdeS/TradeTide/blob/master/notebook.ipynb>`__.
 
+|mps-docs| |mps-python|
+
 .. figure:: https://raw.githubusercontent.com/MartinPdeS/TradeTide/HEAD/docs/images/gui-strategy-workspace.png
 
    Strategy configuration in the local research workspace.
@@ -23,49 +27,30 @@ Open the `project notebook in Colab <https://colab.research.google.com/github/Ma
 Installation
 ------------
 
-|mps-pypi| |mps-downloads| |mps-pypi-release|
-
-|mps-conda| |mps-conda-downloads| |mps-conda-release|
-
 Requires Python ``>=3.10``.
 
-.. code-block:: console
+**PyPI**
 
-   $ python -m pip install TradeTide
+.. code-block:: bash
 
-Install from the ``martinpdes`` Conda channel:
+   python -m pip install TradeTide
 
-.. code-block:: console
+**Conda · martinpdes channel**
 
-   $ conda install -c martinpdes tradetide
+.. code-block:: bash
 
-For an editable source installation:
-
-.. code-block:: console
-
-   $ git clone https://github.com/MartinPdeS/TradeTide.git
-   $ cd TradeTide
-   $ python -m pip install -e .
+   conda install -c martinpdes tradetide
 
 Run a backtest on bundled EUR/USD data
 --------------------------------------
 
+This tutorial runs a complete, reproducible FX backtest with TradeTide.  It
+uses the bundled EUR/USD data, so no data-provider account or download is
+required.  The strategy is deliberately small: Bollinger Bands identify
+potential mean-reversion entries, while fixed take-profit and stop-loss levels
+make the risk rules explicit.
+
 .. code-block:: python
-
-   """
-   Your First FX Backtest
-   ======================
-
-   This tutorial runs a complete, reproducible FX backtest with TradeTide.  It
-   uses the bundled EUR/USD data, so no data-provider account or download is
-   required.  The strategy is deliberately small: Bollinger Bands identify
-   potential mean-reversion entries, while fixed take-profit and stop-loss levels
-   make the risk rules explicit.
-
-   The result is a compact four-panel report showing price and signals, equity,
-   open positions, and drawdown.  It is an example workflow—not investment advice
-   or a claim about live-trading performance.
-   """
 
    # %%
    # Imports
@@ -143,6 +128,8 @@ Run a backtest on bundled EUR/USD data
    result = BacktestResult.from_portfolio(backtester.portfolio)
    result.plot_equity_drawdown()
 
+`View the example source <https://github.com/MartinPdeS/TradeTide/blob/HEAD/docs/examples/quickstart_backtest.py>`__.
+
 Documentation
 -------------
 
@@ -154,8 +141,15 @@ Contributing
 
 |mps-ci| |mps-coverage|
 
-Bug reports, worked examples, and documentation corrections are welcome.
-To set up a development checkout and run the tests, follow the `contributing guide <https://github.com/MartinPdeS/TradeTide/blob/HEAD/CONTRIBUTING.md>`__.
+For an editable source installation:
+
+.. code-block:: bash
+
+   git clone https://github.com/MartinPdeS/TradeTide.git
+   cd TradeTide
+   python -m pip install -e .
+
+For development setup, tests, and pull requests, see the `contributing guide <https://github.com/MartinPdeS/TradeTide/blob/HEAD/CONTRIBUTING.md>`__.
 
 Contact
 -------
@@ -165,44 +159,60 @@ For questions, contact `Martin Poinsinet de Sivry-Houle <mailto:martin.poinsinet
 License
 -------
 
-See the `TradeTide license <https://github.com/MartinPdeS/TradeTide/blob/HEAD/LICENSE>`__ for terms of use.
+Read the `TradeTide license <https://github.com/MartinPdeS/TradeTide/blob/HEAD/LICENSE>`__.
 
 .. |mps-python| image:: https://img.shields.io/pypi/pyversions/tradetide.svg?style=flat&labelColor=282D35&logoColor=white&label=Python&logo=python&color=505E70
+   :height: 22px
    :alt: Supported Python versions
    :target: https://pypi.org/project/tradetide/
 
 .. |mps-pypi| image:: https://img.shields.io/pypi/v/tradetide.svg?style=flat&labelColor=282D35&logoColor=white&label=PyPI&logo=pypi&color=23679C
+   :width: 110px
+   :height: 22px
    :alt: PyPI version
    :target: https://pypi.org/project/tradetide/
 
-.. |mps-downloads| image:: https://img.shields.io/pypi/dm/tradetide.svg?style=flat&labelColor=282D35&logoColor=white&label=PyPI+stats&logo=simpleanalytics&color=23679C
-   :alt: Monthly PyPI downloads
-   :target: https://pypistats.org/packages/tradetide
+.. |mps-downloads| image:: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fpepy.tech%2Fbadge%2Ftradetide&query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&style=flat&labelColor=282D35&logoColor=white&label=Total+downloads&logo=simpleanalytics&color=23679C
+   :width: 165px
+   :height: 22px
+   :alt: Total PyPI downloads
+   :target: https://pepy.tech/projects/tradetide
 
-.. |mps-pypi-release| image:: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fpypi.org%2Frss%2Fproject%2Ftradetide%2Freleases.xml&query=substring%28%2Frss%2Fchannel%2Fitem%5B1%5D%2FpubDate%2C+6%2C+11%29&style=flat&labelColor=282D35&logoColor=white&label=PyPI+release&logo=pypi&color=23679C
+.. |mps-pypi-release| image:: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fpypi.org%2Frss%2Fproject%2Ftradetide%2Freleases.xml&query=substring%28%2Frss%2Fchannel%2Fitem%5B1%5D%2FpubDate%2C+6%2C+11%29&style=flat&labelColor=282D35&logoColor=white&label=Released&logo=pypi&color=23679C
+   :width: 167px
+   :height: 22px
    :alt: Latest PyPI release date
    :target: https://pypi.org/project/tradetide/#history
 
 .. |mps-docs| image:: https://img.shields.io/github/actions/workflow/status/MartinPdeS/TradeTide/deploy_documentation.yml?style=flat&labelColor=282D35&logoColor=white&label=Docs&logo=readthedocs
+   :height: 22px
    :alt: Documentation
    :target: https://martinpdes.github.io/TradeTide/
 
 .. |mps-ci| image:: https://img.shields.io/github/actions/workflow/status/MartinPdeS/TradeTide/tests.yml?style=flat&labelColor=282D35&logoColor=white&label=Tests&logo=githubactions
+   :height: 22px
    :alt: Tests
    :target: https://github.com/MartinPdeS/TradeTide/actions/workflows/tests.yml
 
 .. |mps-coverage| image:: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2FMartinPdeS%2FTradeTide%2Fpython-coverage-comment-action-data%2Fbadge.svg&query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&style=flat&labelColor=282D35&logoColor=white&label=Coverage&logo=codecov&color=505E70
+   :height: 22px
    :alt: Test coverage
    :target: https://htmlpreview.github.io/?https://github.com/MartinPdeS/TradeTide/blob/python-coverage-comment-action-data/htmlcov/index.html
 
 .. |mps-conda| image:: https://img.shields.io/conda/vn/martinpdes/tradetide?style=flat&labelColor=282D35&logoColor=white&label=Conda&logo=anaconda&color=286A50
+   :width: 110px
+   :height: 22px
    :alt: Conda version
    :target: https://anaconda.org/martinpdes/tradetide
 
-.. |mps-conda-downloads| image:: https://img.shields.io/conda/dn/martinpdes/tradetide?style=flat&labelColor=282D35&logoColor=white&label=Conda+total&logo=simpleanalytics&color=286A50
+.. |mps-conda-downloads| image:: https://img.shields.io/conda/dn/martinpdes/tradetide?style=flat&labelColor=282D35&logoColor=white&label=Total+downloads&logo=simpleanalytics&color=286A50
+   :width: 165px
+   :height: 22px
    :alt: Total Conda downloads
    :target: https://anaconda.org/martinpdes/tradetide
 
-.. |mps-conda-release| image:: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fanaconda.org%2Fmartinpdes%2Ftradetide%2Fbadges%2Flatest_release_relative_date.svg&query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&style=flat&labelColor=282D35&logoColor=white&label=Conda+release&logo=anaconda&color=286A50
-   :alt: Latest Conda release
+.. |mps-conda-release| image:: https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fanaconda.org%2Fmartinpdes%2Ftradetide%2Fbadges%2Flatest_release_date.svg&query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2Ftext%28%29&style=flat&labelColor=282D35&logoColor=white&label=Released&logo=anaconda&color=286A50
+   :width: 167px
+   :height: 22px
+   :alt: Latest Conda release date
    :target: https://anaconda.org/martinpdes/tradetide

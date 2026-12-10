@@ -126,6 +126,8 @@ make the risk rules explicit.
    )
    backtester.run()
    result = BacktestResult.from_portfolio(backtester.portfolio)
+
+   # %%
    result.plot_equity_drawdown()
 
 `View the example source <https://github.com/MartinPdeS/TradeTide/blob/HEAD/docs/examples/quickstart_backtest.py>`__.

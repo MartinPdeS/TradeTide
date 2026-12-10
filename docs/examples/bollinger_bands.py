@@ -23,4 +23,5 @@ indicator = BollingerBands(window=10 * minutes, multiplier=1.0)
 
 indicator.run(market)
 
+# %%
 indicator.plot()

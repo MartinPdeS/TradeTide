@@ -82,4 +82,6 @@ backtester.print_summary()
 # ---------------
 # View comprehensive performance metrics and analysis.
 result = BacktestResult.from_portfolio(backtester.portfolio)
+
+# %%
 result.plot_equity_drawdown()

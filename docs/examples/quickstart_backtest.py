@@ -87,4 +87,6 @@ backtester = Backtester(
 )
 backtester.run()
 result = BacktestResult.from_portfolio(backtester.portfolio)
+
+# %%
 result.plot_equity_drawdown()

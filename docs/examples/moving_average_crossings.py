@@ -26,4 +26,5 @@ indicator = MovingAverageCrossing(
 
 indicator.run(market)
 
+# %%
 indicator.plot()

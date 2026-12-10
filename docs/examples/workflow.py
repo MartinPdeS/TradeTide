@@ -112,7 +112,10 @@ position_collection = PositionCollection(
     trade_signal=trade_signals,
 )
 
+# %%
 position_collection.plot()
+
+# %%
 
 # Open positions based on signals and apply exit strategy
 position_collection.open_positions(exit_strategy=risk_strategy)

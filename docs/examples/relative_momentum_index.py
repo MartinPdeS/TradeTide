@@ -29,5 +29,7 @@ indicator = RelativeMomentumIndex(
 
 indicator.run(market)
 
+# %%
+
 # Display the figure using Matplotlib's configured interactive backend.
 figure = indicator.plot()

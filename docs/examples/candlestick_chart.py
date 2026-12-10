@@ -17,4 +17,6 @@ from TradeTide.times import days
 
 market = Market()
 market.load_from_database(Currency.EUR, Currency.USD, time_span=100 * days)
+
+# %%
 market.plot_candles(side="ask", max_candles=500)

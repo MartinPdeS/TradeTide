@@ -15,6 +15,7 @@ globals().update(
         author="Martin Poinsinet de Sivry-Houle",
         repository="MartinPdeS/TradeTide",
         logo="_static/logo.png",
+        html_theme_options={"logo": {"image_dark": "_static/logo-dark.png"}},
         favicon="_static/favicon.png",
         prefer_installed_package=True,
         gallery_default_thumb=str(docs_source.parent / "images" / "logo.png"),

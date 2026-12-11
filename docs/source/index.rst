@@ -4,7 +4,13 @@
    :alt: TradeTide — Trading strategy analysis
    :align: center
    :width: 520px
-   :class: tradetide-home-logo
+   :class: tradetide-home-logo only-light
+
+.. image:: _static/logo-dark.png
+   :alt: TradeTide — Trading strategy analysis
+   :align: center
+   :width: 520px
+   :class: tradetide-home-logo only-dark
 
 **Date**: |today|, **Version**: |version|
 

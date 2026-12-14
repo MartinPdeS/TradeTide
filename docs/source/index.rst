@@ -1,12 +1,12 @@
 .. title:: TradeTide
 
-.. image:: _static/logo.png
+.. image:: ../images/logo-light.svg
    :alt: TradeTide — Trading strategy analysis
    :align: center
    :width: 520px
    :class: tradetide-home-logo only-light
 
-.. image:: _static/logo-dark.png
+.. image:: ../images/logo-dark.svg
    :alt: TradeTide — Trading strategy analysis
    :align: center
    :width: 520px
